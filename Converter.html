@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Weight Converter</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">UnitConverter</div>
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="converter.html">Converter</a></li>
+    </ul>
+</nav>
+
+<div class="converter-container">
+    <h2 style="color:var(--gold); text-shadow:var(--gold-glow); text-align:center;">
+        Weight Converter
+    </h2>
+
+    <input type="text" id="weightInput" placeholder="Enter value">
+
+    <label>From:</label>
+    <select id="fromUnit">
+        <option value="kg">Kilograms (kg)</option>
+        <option value="g">Grams (g)</option>
+        <option value="mg">Milligrams (mg)</option>
+    </select>
+
+    <label>To:</label>
+    <select id="toUnit">
+        <option value="g">Grams (g)</option>
+        <option value="kg">Kilograms (kg)</option>
+        <option value="mg">Milligrams (mg)</option>
+    </select>
+
+    <div id="errorBox"></div>
+
+    <button id="convertBtn">Convert</button>
+
+    <div id="resultPanel">
+        Result: <span id="convertedResult"></span>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
